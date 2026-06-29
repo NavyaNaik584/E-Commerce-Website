@@ -1,0 +1,21 @@
+.footer{
+    background:#131921;
+    color:white;
+    text-align:center;
+    padding:40px;
+    margin-top:50px;
+}
+
+.footer-links{
+    margin:20px 0;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+.footer-links a:hover{
+    color:#ffd814;
+}
